@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cobblestack — Mobile Development</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg: #0d0d0d;
+      --surface: #161616;
+      --border: #2a2a2a;
+      --text: #e8e8e8;
+      --muted: #888;
+      --accent: #4f8ef7;
+      --accent-dark: #3a72d8;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      line-height: 1.6;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    header {
+      padding: 2rem 2rem 1.5rem;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .logo {
+      font-size: 1.25rem;
+      font-weight: 700;
+      letter-spacing: -0.5px;
+      color: var(--text);
+    }
+
+    .logo span { color: var(--accent); }
+
+    nav a {
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 0.9rem;
+      transition: color 0.15s;
+    }
+
+    nav a:hover { color: var(--text); }
+
+    main { flex: 1; }
+
+    .hero {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 6rem 2rem 5rem;
+      text-align: center;
+    }
+
+    .hero h1 {
+      font-size: clamp(2rem, 5vw, 3.25rem);
+      font-weight: 700;
+      letter-spacing: -1px;
+      line-height: 1.15;
+      margin-bottom: 1.25rem;
+    }
+
+    .hero h1 em {
+      font-style: normal;
+      color: var(--accent);
+    }
+
+    .hero p {
+      font-size: 1.125rem;
+      color: var(--muted);
+      max-width: 540px;
+      margin: 0 auto 2.5rem;
+    }
+
+    .cta {
+      display: inline-block;
+      background: var(--accent);
+      color: #fff;
+      text-decoration: none;
+      padding: 0.8rem 2rem;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 1rem;
+      transition: background 0.15s;
+    }
+
+    .cta:hover { background: var(--accent-dark); }
+
+    .platforms {
+      display: flex;
+      justify-content: center;
+      gap: 1rem;
+      margin-top: 3rem;
+      flex-wrap: wrap;
+    }
+
+    .platform-tag {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 0.4rem 0.9rem;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    .services {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 4rem 2rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.75rem;
+    }
+
+    .card-icon {
+      font-size: 1.5rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .card h3 {
+      font-size: 1.05rem;
+      font-weight: 600;
+      margin-bottom: 0.5rem;
+    }
+
+    .card p {
+      font-size: 0.9rem;
+      color: var(--muted);
+      line-height: 1.55;
+    }
+
+    .contact {
+      background: var(--surface);
+      border-top: 1px solid var(--border);
+      text-align: center;
+      padding: 4rem 2rem;
+    }
+
+    .contact h2 {
+      font-size: 1.75rem;
+      font-weight: 700;
+      margin-bottom: 0.75rem;
+    }
+
+    .contact p {
+      color: var(--muted);
+      margin-bottom: 1.75rem;
+    }
+
+    .contact a.cta { font-size: 0.95rem; }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 1.5rem 2rem;
+      text-align: center;
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <span class="logo">cobble<span>stack</span></span>
+    <nav><a href="mailto:raiter132@gmail.com">Contact</a></nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Mobile apps built <em>fast</em>,<br>delivered right.</h1>
+      <p>Cobblestack is a boutique mobile development studio. We build native iOS and Android apps — and cross-platform when it makes sense — on tight timelines with clear communication.</p>
+      <a class="cta" href="mailto:raiter132@gmail.com">Start a project</a>
+      <div class="platforms">
+        <span class="platform-tag">iOS (SwiftUI)</span>
+        <span class="platform-tag">Android (Jetpack Compose)</span>
+        <span class="platform-tag">React Native</span>
+        <span class="platform-tag">Flutter</span>
+      </div>
+    </section>
+
+    <section class="services">
+      <div class="card">
+        <div class="card-icon">📱</div>
+        <h3>New app development</h3>
+        <p>From wireframe to App Store — we scope the project, build it, and hand off a production-ready codebase.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">🔧</div>
+        <h3>Feature additions</h3>
+        <p>Have an existing app that needs new screens, integrations, or performance work? We slot in cleanly.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">🚀</div>
+        <h3>Fast turnaround</h3>
+        <p>Small team, no bureaucracy. You get a clear estimate upfront and daily progress on the build.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">🔍</div>
+        <h3>Code review &amp; rescue</h3>
+        <p>Inherited a broken codebase or a stalled project? We audit, stabilize, and get it moving again.</p>
+      </div>
+    </section>
+  </main>
+
+  <section class="contact">
+    <h2>Ready to build?</h2>
+    <p>Send us a short description of what you need and we'll get back to you with a rough scope and timeline — usually within 24 hours.</p>
+    <a class="cta" href="mailto:raiter132@gmail.com">raiter132@gmail.com</a>
+  </section>
+
+  <footer>
+    &copy; 2026 Cobblestack. All rights reserved.
+  </footer>
+
+</body>
+</html>
